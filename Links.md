@@ -1,4 +1,4 @@
-The Basic Principles in Deep Neural Networks
+The Basic Principles in Deep Neural Networks<br/>
 <http://sanghyukchun.github.io/54/>
 
 machine learning 관련 정리된 개인 블로그<br/>
