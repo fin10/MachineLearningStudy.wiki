@@ -1,3 +1,6 @@
+Coursera Neural Networks for Machine Learning 강의 정리<br/>
+<http://sanghyukchun.github.io/39/>
+
 The Basic Principles in Deep Neural Networks<br/>
 <http://sanghyukchun.github.io/54/>
 
