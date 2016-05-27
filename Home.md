@@ -3,13 +3,4 @@ Tag-aware recommender systems based on deep neural networks
 
 2016/5/19 전창용<br/>
 [Deep Convolutional Neural Networks for Sentiment Analysis of Short Texts](https://github.com/fin10/MachineLearningStudy/issues/1)<br/>
-keywords: NLP, CharSCNN, CNN, Sentiment analysis, word-level embeddings, character-level embeddings
-
-
-***
-
-Markdown 문법 소개<br/>
-<http://blog.kalkin7.com/2014/02/10/lets-write-using-markdown>
-
-
-
+character level부터 sentence level까지의 정보를 추출하는 CNN 구조를 제안. short text의 classification에 적용.
