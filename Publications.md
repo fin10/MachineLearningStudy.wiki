@@ -3,4 +3,4 @@
 keywords: CharSCNN, CNN, Sentiment analysis, word-level embeddings, character-level embeddings
 
 2016/5/31 박혜진<br/>
-[Tag-aware recommender systems based on deep neural networks](https://github.com/fin10/MachineLearning/wiki/1.2.-Tag-aware-recommender-systems-based-on-deep-neural-networks)<br/>
+Tag-aware recommender systems based on deep neural networks
