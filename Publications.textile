@@ -1,5 +1,7 @@
 2016/5/19 전창용
 Deep Convolutional Neural Networks for Sentiment Analysis of Short Texts
+"http://www.anthology.aclweb.org/C/C14/C14-1008.pdf":http://www.anthology.aclweb.org/C/C14/C14-1008.pdf
 
 2016/5/31 박혜진
 Tag-aware recommender systems based on deep neural networks
+"http://www.sciencedirect.com/science/article/pii/S0925231216301151":http://www.sciencedirect.com/science/article/pii/S0925231216301151
