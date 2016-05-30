@@ -1,3 +1,7 @@
+**Graphical Model**<br/>
+확률 변수 간의 독립성을 그래프로 표현<br/>
+확률 변수는 마디(node)로 표현되며, 확률 변수 간의 조건적 독립성(conditional independency)은 모서리(edge)로 표현된다.
+
 **bias**<br/>
 평균적으로 가설 h(x)가 얼마나 실제 현상 y(x)와 떨어져 있느냐<br/>
 bias가 낮을수록 실제 현상에 유사하며, bias가 높을수록 실제 현상과 멀어진다.
