@@ -1,4 +1,4 @@
-Restricted Boltzmann Machines
+Restricted Boltzmann Machines<br/>
 <http://deeplearning4j.org/kr-restrictedboltzmannmachine>
 
 Deep belief network<br/>
