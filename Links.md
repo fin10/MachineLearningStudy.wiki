@@ -1,4 +1,4 @@
-Deep belief network
+Deep belief network<br/>
 <http://www.whydsp.org/283>
 
 Coursera Neural Networks for Machine Learning 강의 정리<br/>
