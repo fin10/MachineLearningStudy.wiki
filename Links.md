@@ -1,3 +1,6 @@
+Deep belief network
+<http://www.whydsp.org/283>
+
 Coursera Neural Networks for Machine Learning 강의 정리<br/>
 <http://sanghyukchun.github.io/39/>
 
