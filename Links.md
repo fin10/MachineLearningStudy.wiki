@@ -1,4 +1,4 @@
-DeepLearningBook
+DeepLearningBook<br/>
 <https://github.com/HFTrader/DeepLearningBook>
 
 Restricted Boltzmann Machines<br/>
