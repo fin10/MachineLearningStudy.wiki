@@ -1,7 +1,11 @@
 **dropout**<br/>
 
-**pretraining**<br/>
+**input/output gates**<br/>
+vanishing gradient를 해결하기 위해서 node의 사용유무를 변경한다.
 
+**pretraining**<br/>
+딥러닝에서 초기 layer의 node들을 unsupervised learning으로 initial 값을 설정한다.<br/>
+(backpropagation으로 w를 업데이트할 때 너무 많은 layer로 인하여 초기 layer의 node들이 학습되지 않는 문제가 있다.)
 
 **Graphical Model**<br/>
 확률 변수 간의 독립성을 그래프로 표현<br/>
