@@ -1,3 +1,6 @@
+**pretraining**<br/>
+
+
 **Graphical Model**<br/>
 확률 변수 간의 독립성을 그래프로 표현<br/>
 확률 변수는 마디(node)로 표현되며, 확률 변수 간의 조건적 독립성(conditional independency)은 모서리(edge)로 표현된다.
