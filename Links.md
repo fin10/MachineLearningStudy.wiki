@@ -1,3 +1,6 @@
+DeepLearningBook
+<https://github.com/HFTrader/DeepLearningBook>
+
 Restricted Boltzmann Machines<br/>
 <http://deeplearning4j.org/kr-restrictedboltzmannmachine>
 
