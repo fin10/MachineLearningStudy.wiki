@@ -5,6 +5,7 @@ Restricted Boltzmann Machines<br/>
 <http://deeplearning4j.org/kr-restrictedboltzmannmachine>
 
 Deep belief network<br/>
+<http://deepcumen.com/2015/04/deep-belief-network/><br/>
 <http://www.whydsp.org/283>
 
 Coursera Neural Networks for Machine Learning 강의 정리<br/>
