@@ -1,3 +1,6 @@
+Word embeddning 알고리즘 비교<br/>
+<http://nohhj.blogspot.kr/2015/08/word-embedding.html>
+
 Autoencoder<br/>
 <http://solarisailab.com/archives/113>
 
