@@ -1,4 +1,4 @@
-word2vec Parameter Learning Explained
+word2vec Parameter Learning Explained<br/>
 <http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf>
 
 Word embeddning 알고리즘 비교<br/>
