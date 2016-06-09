@@ -1,6 +1,8 @@
-Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank
-<http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.383.1327&rep=rep1&type=pdf>
+A Neural Probabilistic Language Model<br/>
+<http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf>
 
+Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank<br/>
+<http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.383.1327&rep=rep1&type=pdf>
 
 Distributed representations of sentences and documents<br/>
 <http://arxiv.org/pdf/1405.4053v2.pdf>
