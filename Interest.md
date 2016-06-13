@@ -1,3 +1,6 @@
+Fast and easy language understanding for dialog systems with Microsoft Language Understanding Intelligent Service (LUIS)<br/>
+<http://www.aclweb.org/anthology/W15-4622>
+
 Sequence to Sequence Learning with Neural Networks<br/>
 <http://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf>
 
