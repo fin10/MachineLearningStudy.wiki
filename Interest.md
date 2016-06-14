@@ -1,3 +1,6 @@
+위키백과로부터 기계학습 기반 한국어 지식베이스 구축<br/>
+<http://dx.doi.org/10.5626/JOK.2015.42.8.1065>
+
 Fast and easy language understanding for dialog systems with Microsoft Language Understanding Intelligent Service (LUIS)<br/>
 <http://www.aclweb.org/anthology/W15-4622>
 
