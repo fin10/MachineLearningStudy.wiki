@@ -1,6 +1,3 @@
-Improving Classification-Based Natural Language Understanding with Non-Expert Annotation<br/>
-<https://www.researchgate.net/profile/Helen_Hastie2/publication/279447259_INLG_and_SIGDIAL_2014/links/5593ae2808ae5af2b0eb983e.pdf#page=89>
-
 Fast and easy language understanding for dialog systems with Microsoft Language Understanding Intelligent Service (LUIS)<br/>
 <http://www.aclweb.org/anthology/W15-4622>
 
