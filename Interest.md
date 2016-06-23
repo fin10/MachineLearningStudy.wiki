@@ -1,3 +1,6 @@
+Convolutional Neural Networks for Sentence Classification<br/>
+<http://arxiv.org/pdf/1408.5882v2.pdf>
+
 자연어 기반 인터페이스에서 개체명 패턴을 이용한 효과적인 개체명과 주제어 인식 방법<br/>
 <http://dx.doi.org/10.14801/kiitr.2014.12.1.121>
 
