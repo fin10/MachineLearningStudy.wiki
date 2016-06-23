@@ -1,3 +1,6 @@
+Learning semantic representations using convolutional neural networks for web search<br/>
+<http://dl.acm.org/ft_gateway.cfm?id=2577348&ftid=1444879&dwn=1&CFID=634929742&CFTOKEN=88375245>
+
 Convolutional Neural Networks for Sentence Classification<br/>
 <http://arxiv.org/pdf/1408.5882v2.pdf>
 
