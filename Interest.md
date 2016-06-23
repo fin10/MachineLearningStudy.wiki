@@ -9,6 +9,7 @@ Fast and easy language understanding for dialog systems with Microsoft Language 
 
 Sequence to Sequence Learning with Neural Networks<br/>
 <http://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf>
+for Translations
 
 A Neural Probabilistic Language Model<br/>
 <http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf>
