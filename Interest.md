@@ -2,7 +2,8 @@ Learning semantic representations using convolutional neural networks for web se
 <http://dl.acm.org/ft_gateway.cfm?id=2577348&ftid=1444879&dwn=1&CFID=634929742&CFTOKEN=88375245>
 
 Convolutional Neural Networks for Sentence Classification<br/>
-<http://arxiv.org/pdf/1408.5882v2.pdf>
+<http://arxiv.org/pdf/1408.5882v2.pdf><br/>
+해설: http://deepcumen.com/2015/09/convolutional-neural-networks-for-sentence-classification/<br/>
 
 자연어 기반 인터페이스에서 개체명 패턴을 이용한 효과적인 개체명과 주제어 인식 방법<br/>
 <http://dx.doi.org/10.14801/kiitr.2014.12.1.121>
