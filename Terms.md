@@ -1,6 +1,9 @@
 **Max-over-time pooling**<br/>
 convolutional layer의 각 feature map에서 가장 큰 값 한개만 가져오는 방법. 문장 길이의 변화에 영향을 받지 않는다.
 
+**dropout regularization**<br/>
+DNN에서 overfitting을 방지하기 위한 방법으로 hidden layout안에 몇몇 unit들을 생략한다.
+
 **input/output gates**<br/>
 vanishing gradient를 해결하기 위해서 node의 사용유무를 변경한다.
 
