@@ -1,4 +1,5 @@
-**dropout**<br/>
+**Max-over-time pooling**<br/>
+convolutional layer의 각 feature map에서 가장 큰 값 한개만 가져오는 방법. 문장 길이의 변화에 영향을 받지 않는다.
 
 **input/output gates**<br/>
 vanishing gradient를 해결하기 위해서 node의 사용유무를 변경한다.
