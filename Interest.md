@@ -1,16 +1,13 @@
-Semantic hashing
-<http://www.sciencedirect.com/science/article/pii/S0888613X08001813>
+[Semantic hashing](http://www.sciencedirect.com/science/article/pii/S0888613X08001813)
 
-TOWARDS DEEPER UNDERSTANDING:<br/>
-DEEP CONVEX NETWORKS FOR SEMANTIC UTTERANCE CLASSIFICATION<br/>
-<http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6289054>
+[TOWARDS DEEPER UNDERSTANDING:DEEP CONVEX NETWORKS FOR SEMANTIC UTTERANCE CLASSIFICATION](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6289054)
 
-Learning semantic representations using convolutional neural networks for web search<br/>
-<http://dl.acm.org/ft_gateway.cfm?id=2577348&ftid=1444879&dwn=1&CFID=634929742&CFTOKEN=88375245>
+[Learning semantic representations using convolutional neural networks for web search]
+(http://dl.acm.org/ft_gateway.cfm?id=2577348&ftid=1444879&dwn=1&CFID=634929742&CFTOKEN=88375245)
 
-Convolutional Neural Networks for Sentence Classification<br/>
-<http://arxiv.org/pdf/1408.5882v2.pdf><br/>
-해설: http://deepcumen.com/2015/09/convolutional-neural-networks-for-sentence-classification/<br/>
+[Convolutional Neural Networks for Sentence Classification]
+(http://arxiv.org/pdf/1408.5882v2.pdf)<br/>
+[해설](http://deepcumen.com/2015/09/convolutional-neural-networks-for-sentence-classification/)
 
 자연어 기반 인터페이스에서 개체명 패턴을 이용한 효과적인 개체명과 주제어 인식 방법<br/>
 <http://dx.doi.org/10.14801/kiitr.2014.12.1.121>
