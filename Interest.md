@@ -1,3 +1,7 @@
+TOWARDS DEEPER UNDERSTANDING:<br/>
+DEEP CONVEX NETWORKS FOR SEMANTIC UTTERANCE CLASSIFICATION<br/>
+<http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6289054>
+
 Learning semantic representations using convolutional neural networks for web search<br/>
 <http://dl.acm.org/ft_gateway.cfm?id=2577348&ftid=1444879&dwn=1&CFID=634929742&CFTOKEN=88375245>
 
