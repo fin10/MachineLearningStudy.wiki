@@ -1,3 +1,6 @@
+Semantic hashing
+<http://www.sciencedirect.com/science/article/pii/S0888613X08001813>
+
 TOWARDS DEEPER UNDERSTANDING:<br/>
 DEEP CONVEX NETWORKS FOR SEMANTIC UTTERANCE CLASSIFICATION<br/>
 <http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6289054>
