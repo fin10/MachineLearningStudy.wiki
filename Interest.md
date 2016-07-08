@@ -1,5 +1,5 @@
-[Spoken language understanding](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1511821)
-Ye-Yi Wang, Li Deng, A. Acero
+[Spoken language understanding](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1511821)<br/>
+Ye-Yi Wang, Li Deng, A. Acero<br/>
 IEEE Signal Processing Magazine, 2015
 
 [Semantic hashing](http://www.sciencedirect.com/science/article/pii/S0888613X08001813)
