@@ -1,3 +1,6 @@
+[CONTEXTUAL SPOKEN LANGUAGE UNDERSTANDING USING RECURRENT NEURAL NETWORKS](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/0005271.pdf)<br/>
+Yangyang Shi, Kaisheng Yao, Hu Chen, Yi-Cheng Pan, Mei-Yuh Hwang, Baolin Peng, 2015
+
 [Spoken language understanding](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1511821)<br/>
 Ye-Yi Wang, Li Deng, A. Acero<br/>
 IEEE Signal Processing Magazine, 2015
