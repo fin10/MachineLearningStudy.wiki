@@ -1,3 +1,5 @@
+[Discriminative vs. Generative model](http://sens.tistory.com/408)
+
 word2vec Parameter Learning Explained<br/>
 <http://www-personal.umich.edu/~ronxin/pdf/w2vexp.pdf>
 
